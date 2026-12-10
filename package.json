@@ -1,0 +1,13 @@
+{
+  "name": "pratica-responsividade",
+  "version": "1.0.0",
+  "description": "Atividade prática: página responsiva com Media Queries (HTML + CSS) e testes automatizados",
+  "scripts": {
+    "test": "node --test tests/",
+    "test:estrutura": "node --test tests/estrutura.test.cjs",
+    "test:browser": "node --test tests/responsive.test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.57.0"
+  }
+}

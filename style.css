@@ -1,0 +1,96 @@
+/* ============================================================
+   Atividade Prática - Responsividade com Media Queries
+   Estratégia: Mobile First (do menor para o maior breakpoint)
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Cabeçalho da página */
+.cabecalho {
+  text-align: center;
+  padding: 32px 16px 16px;
+}
+
+.cabecalho h1 {
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+  color: #0f172a;
+}
+
+.cabecalho p {
+  margin: 0;
+  color: #64748b;
+}
+
+/* Container dos blocos: padrão = 1 única coluna (menor que 480px) */
+.container {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 16px;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* Estilo dos blocos */
+.bloco {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #2563eb;
+  border-radius: 10px;
+  padding: 24px 16px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+
+.bloco h2 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+}
+
+.bloco p {
+  margin: 0;
+  color: #64748b;
+}
+
+/* Cores de destaque diferentes para cada bloco */
+.bloco-1 { border-top-color: #2563eb; }
+.bloco-2 { border-top-color: #dc2626; }
+.bloco-3 { border-top-color: #16a34a; }
+.bloco-4 { border-top-color: #d97706; }
+.bloco-5 { border-top-color: #7c3aed; }
+.bloco-6 { border-top-color: #0891b2; }
+
+/* ============================================================
+   RESPONSIVIDADE (Media Queries)
+   ============================================================ */
+
+/* Breakpoint 480px: 2 colunas */
+@media (min-width: 480px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Breakpoint 768px: 3 colunas */
+@media (min-width: 768px) {
+  .container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Breakpoint 1280px: 6 colunas - cada bloco em uma coluna */
+@media (min-width: 1280px) {
+  .container {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
