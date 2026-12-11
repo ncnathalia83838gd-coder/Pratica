@@ -18,7 +18,9 @@ let chromium;
 try {
   ({ chromium } = require('playwright'));
 } catch (erro) {
-  console.error('\n[AVISO] Playwright não instalado. Rode: npm install && npx playwright install chromium\n');
+  console.error(
+    '\n[AVISO] Playwright não instalado. Rode: ' +
+    'npm install && npx playwright install chromium\n');
   process.exit(1);
 }
 
@@ -80,7 +82,8 @@ test('página responde aos breakpoints da atividade', async (t) => {
           );
           assert.ok(
             resultado.overflow <= 0,
-            `sem overflow horizontal em ${cenario.largura}px (overflow=${resultado.overflow}px)`
+            `sem overflow horizontal em ${cenario.largura}px ` +
+              `(overflow=${resultado.overflow}px)`
           );
           assert.deepStrictEqual(errosConsole, [], 'sem erros no console do navegador');
 
